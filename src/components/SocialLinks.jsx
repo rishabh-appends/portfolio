@@ -24,6 +24,9 @@ export default function SocialLinks() {
           <h2 className="mt-2 font-display text-3xl font-bold tracking-tight text-ink sm:text-5xl">
             FIND ME AROUND THE INTERNET
           </h2>
+          <p className="mt-4 max-w-2xl text-sm leading-relaxed text-zinc-600 sm:text-base">
+            Always happy to connect with fellow builders, students, and developers.
+          </p>
         </div>
 
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
@@ -59,6 +62,9 @@ export default function SocialLinks() {
                       </h3>
                       <p className="mt-1 truncate text-xs font-medium text-zinc-500">
                         {social.username}
+                      </p>
+                      <p className="mt-2.5 text-xs leading-relaxed text-zinc-600">
+                        {social.description}
                       </p>
                     </div>
                   </div>

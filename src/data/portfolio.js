@@ -55,6 +55,7 @@ export const portfolioData = {
       label: 'CURRENT YEAR',
       title: 'First Year',
       subtitle: 'Early builder & explorer',
+      description: 'B.Tech Undergraduate',
       span: 'md:col-span-1',
       accent: 'from-lime-500/20 via-emerald-400/10 to-transparent',
     },
@@ -99,6 +100,7 @@ export const portfolioData = {
       title: 'OfferGuard',
       category: 'Cybersecurity / Web Development',
       badge: 'INCURSION 2027',
+      status: 'Live',
       description:
         'A project developed for INCURSION 2027, focused on helping users identify suspicious or potentially fraudulent opportunities and making digital opportunity verification more accessible.',
       technologies: ['Web Application', 'Opportunity Verification'],
@@ -112,6 +114,7 @@ export const portfolioData = {
       title: 'MISPLACED',
       category: 'AI / Cybersecurity / Student Safety',
       badge: 'Concept',
+      status: 'Concept',
       description:
         'A scam-detection concept designed for students and freshers in India, addressing fraudulent opportunities and online scams.',
       technologies: ['AI Concept', 'Student Safety'],
@@ -125,6 +128,7 @@ export const portfolioData = {
       title: 'Central Sports Network (CSN)',
       category: 'SportsTech / EsportsTech',
       badge: 'Concept',
+      status: 'Concept',
       description:
         'A sports-tech and esports ecosystem concept connecting players, colleges, universities, clubs, and tournaments through a persistent player identity.',
       technologies: ['Ecosystem Concept', 'Player Identity'],
@@ -164,9 +168,12 @@ export const portfolioData = {
       active: true,
       items: [
         {
-          title: 'INCURSION 2027',
+          title: 'INCURSION 2027 Participation',
+          context: 'Hackathon Project — OfferGuard',
           detail:
-            'Participated in INCURSION 2027, collaborating in a team environment to conceptualize and build OfferGuard.',
+            'Participated in INCURSION 2027, designing and building OfferGuard to help users identify suspicious or potentially fraudulent opportunities.',
+          link: 'https://offerguard-2027-three.vercel.app/',
+          linkLabel: 'View OfferGuard',
         },
       ],
     },
@@ -176,30 +183,37 @@ export const portfolioData = {
       items: [
         {
           title: 'Building OfferGuard',
+          context: 'Team Collaboration',
           detail:
-            'Worked collaboratively to build and ship OfferGuard, focused on accessible digital opportunity verification.',
+            'Collaborated with teammates on OfferGuard, contributing to turning an opportunity-verification idea into a deployed web application.',
+          link: 'https://github.com/hemantmeena0510/Offerguard-2027',
+          linkLabel: 'View Repository',
         },
       ],
     },
     {
       section: 'Technical Events',
       active: false,
-      placeholder: 'Ready to add upcoming workshops, talks, and campus tech events.',
+      placeholder:
+        'Actively participating in campus tech communities, workshops, and upcoming developer events.',
     },
     {
       section: 'Internships',
       active: false,
-      placeholder: 'Currently a first-year student — open to future internship opportunities.',
+      placeholder:
+        'Currently a first-year B.Tech student — actively learning, building projects, and open to future internship opportunities.',
     },
     {
       section: 'Certifications',
       active: false,
-      placeholder: 'Space reserved for verified technical certifications.',
+      placeholder:
+        'Focused on hands-on project building and foundational computer science coursework. Verified certifications will be listed here.',
     },
     {
       section: 'Achievements',
       active: false,
-      placeholder: 'Space reserved for future milestones and recognitions.',
+      placeholder:
+        'Just getting started in my engineering journey — milestones and recognitions will be added as they happen.',
     },
   ],
 
@@ -208,24 +222,28 @@ export const portfolioData = {
       name: 'GitHub',
       username: '@rishabh-appends',
       url: 'https://github.com/rishabh-appends',
+      description: 'Open-source code, experiments, and project repositories.',
       external: true,
     },
     {
       name: 'LinkedIn',
       username: 'rishabhgupta-appends',
       url: 'https://www.linkedin.com/in/rishabhgupta-appends',
+      description: 'Academic journey, collaborations, and professional network.',
       external: true,
     },
     {
       name: 'X / Twitter',
       username: '@rishabh_appends',
       url: 'https://x.com/rishabh_appends',
+      description: 'Thoughts on tech, building in public, and discoveries.',
       external: true,
     },
     {
       name: 'Email',
       username: 'rishabhgupta.appends@gmail.com',
       url: 'mailto:rishabhgupta.appends@gmail.com',
+      description: 'Direct line for opportunities, hackathons, or a quick hello.',
       external: false,
     },
   ],

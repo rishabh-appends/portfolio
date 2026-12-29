@@ -33,6 +33,9 @@ export default function About() {
           <h2 className="mt-2 font-display text-3xl font-bold tracking-tight text-ink sm:text-5xl">
             A LITTLE ABOUT ME
           </h2>
+          <p className="mt-4 max-w-2xl text-sm leading-relaxed text-zinc-600 sm:text-base">
+            A snapshot of who I am, where I study, and what excites me in technology.
+          </p>
         </div>
 
         <div className="grid grid-cols-1 gap-5 md:grid-cols-4">
@@ -71,6 +74,12 @@ export default function About() {
                       {card.subtitle && (
                         <p className="mt-2 text-sm leading-relaxed text-zinc-600">
                           {card.subtitle}
+                        </p>
+                      )}
+
+                      {card.description && (
+                        <p className="mt-1 text-xs font-medium text-zinc-500">
+                          {card.description}
                         </p>
                       )}
 

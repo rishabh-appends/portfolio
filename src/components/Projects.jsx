@@ -20,7 +20,7 @@ export default function Projects() {
             </h2>
           </div>
           <p className="max-w-sm text-sm text-zinc-500">
-            Projects and product concepts exploring web development, AI, and real-world student problems.
+            Projects and product concepts exploring cybersecurity, student safety, web development, and connected ecosystems.
           </p>
         </div>
 
@@ -49,8 +49,15 @@ export default function Projects() {
                       <span className="font-mono text-xs font-semibold tracking-[0.2em] text-white/85">
                         PROJECT {project.id}
                       </span>
-                      <span className="rounded-full bg-white/20 px-3 py-1 text-xs font-semibold backdrop-blur-md">
-                        {project.badge}
+                      <span className="flex items-center gap-2">
+                        {project.status && project.status !== project.badge && (
+                          <span className="rounded-full bg-emerald-400/20 px-3 py-1 text-xs font-semibold backdrop-blur-md">
+                            {project.status}
+                          </span>
+                        )}
+                        <span className="rounded-full bg-white/20 px-3 py-1 text-xs font-semibold backdrop-blur-md">
+                          {project.badge}
+                        </span>
                       </span>
                     </div>
 

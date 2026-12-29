@@ -17,6 +17,9 @@ export default function Education() {
           <h2 className="mt-2 font-display text-3xl font-bold tracking-tight text-ink sm:text-5xl">
             THE LEARNING JOURNEY
           </h2>
+          <p className="mt-4 max-w-2xl text-sm leading-relaxed text-zinc-600 sm:text-base">
+            Building a strong foundation in computer science, data science, and engineering.
+          </p>
         </div>
 
         <div className="relative pl-6 sm:pl-10">

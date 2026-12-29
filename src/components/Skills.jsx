@@ -24,6 +24,9 @@ export default function Skills() {
           <h2 className="mt-2 font-display text-3xl font-bold tracking-tight text-ink sm:text-5xl">
             MY TOOLKIT
           </h2>
+          <p className="mt-4 max-w-2xl text-sm leading-relaxed text-zinc-600 sm:text-base">
+            Languages, frontend foundations, developer tools, and AI-assisted workflows I use to learn and build.
+          </p>
         </div>
 
         <div className="grid grid-cols-1 gap-5 md:grid-cols-2">
