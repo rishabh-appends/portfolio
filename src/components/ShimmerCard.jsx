@@ -41,21 +41,8 @@ export default function ShimmerCard({
       whileHover={shouldReduceMotion ? undefined : { y: -4 }}
       whileTap={shouldReduceMotion ? undefined : { scale: 0.99 }}
       transition={{ type: 'spring', stiffness: 320, damping: 24 }}
-      className={`group liquid-glass-card relative rounded-3xl p-[1.5px] transition-shadow duration-500 ${className}`}
+      className={`group liquid-glass-card relative rounded-3xl transition-shadow duration-500 ${className}`}
     >
-      <div
-        aria-hidden="true"
-        className="mobile-ambient-aura pointer-events-none absolute -inset-1 -z-10 rounded-[26px] wrapped-border-flow opacity-0 blur-2xl transition-opacity duration-500 group-hover:opacity-25"
-      />
-      <div
-        aria-hidden="true"
-        className="mobile-ambient-border pointer-events-none absolute inset-0 rounded-3xl wrapped-border-flow opacity-0 transition-opacity duration-500 group-hover:opacity-100"
-      />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0 rounded-3xl border border-zinc-200/90 transition-opacity duration-300 group-hover:opacity-0"
-      />
-
       <div
         className={`relative h-full w-full overflow-hidden rounded-[22.5px] bg-white/95 shadow-[0_2px_16px_-4px_rgba(17,17,19,0.06)] backdrop-blur-md transition-shadow duration-500 group-hover:shadow-[0_18px_40px_-14px_rgba(17,17,19,0.12)] ${innerClassName}`}
       >
@@ -65,7 +52,7 @@ export default function ShimmerCard({
             className="pointer-events-none absolute inset-0 transition-opacity duration-500"
             style={{
               opacity: spotlight.active ? 1 : 0,
-              background: `radial-gradient(420px circle at ${spotlight.x}% ${spotlight.y}%, rgba(124, 58, 237, 0.11), rgba(6, 182, 212, 0.08) 38%, rgba(251, 113, 133, 0.05) 62%, transparent 78%)`,
+              background: `radial-gradient(420px circle at ${spotlight.x}% ${spotlight.y}%, rgba(197, 42, 69, 0.10), rgba(217, 106, 123, 0.07) 38%, rgba(241, 181, 189, 0.045) 62%, transparent 78%)`,
             }}
           />
         )}

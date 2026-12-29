@@ -16,6 +16,17 @@
   --wine: #541321;
   --rose: #d96a7b;
   --blush: #f1b5bd;
+  --card-outline: rgba(84, 19, 33, 0.13);
+  --card-edge-highlight: rgba(255, 255, 255, 0.66);
+  --card-inner-shadow: 0 12px 34px -24px rgba(84, 19, 33, 0.38);
+  --card-ambient-shadow: 0 18px 44px -28px rgba(84, 19, 33, 0.32);
+  --card-hover-outline: linear-gradient(135deg, rgba(197, 42, 69, 0.45), rgba(217, 106, 123, 0.32));
+  --card-hover-shadow: 0 24px 48px -28px rgba(143, 23, 53, 0.38);
+  --card-surface: linear-gradient(145deg, rgba(255, 255, 255, 0.58), rgba(255, 255, 255, 0.24)), rgba(var(--surface), 0.78);
+  --card-surface-hover: linear-gradient(145deg, rgba(255, 255, 255, 0.68), rgba(255, 250, 250, 0.3)), rgba(var(--surface), 0.84);
+  --card-inset-surface: linear-gradient(145deg, rgba(255, 255, 255, 0.62), rgba(241, 181, 189, 0.16));
+  --card-inset-border: rgba(143, 23, 53, 0.14);
+  --card-inset-shadow: inset 0 1px rgba(255, 255, 255, 0.54), 0 6px 18px -14px rgba(84, 19, 33, 0.32);
   --pointer-x: 50%;
   --pointer-y: 40%;
   --wrapped-gradient: linear-gradient(120deg, #541321 0%, #8f1735 48%, #c52a45 72%, #d96a7b 100%);
@@ -23,14 +34,25 @@
 
 :root[data-theme='dark'] {
   color-scheme: dark;
-  --canvas: #171315;
-  --canvas-rgb: 23, 19, 21;
+  --canvas: #100a0d;
+  --canvas-rgb: 16, 10, 13;
   --surface: 53, 13, 24;
   --surface-strong: 84, 19, 33;
   --ink: #f8f5f4;
   --muted: #d3b9be;
   --border: rgba(241, 181, 189, 0.14);
   --border-strong: rgba(217, 106, 123, 0.32);
+  --card-outline: rgba(241, 181, 189, 0.14);
+  --card-edge-highlight: rgba(241, 181, 189, 0.11);
+  --card-inner-shadow: 0 18px 38px -26px rgba(0, 0, 0, 0.68);
+  --card-ambient-shadow: 0 20px 46px -28px rgba(0, 0, 0, 0.66);
+  --card-hover-outline: linear-gradient(135deg, rgba(217, 106, 123, 0.48), rgba(197, 42, 69, 0.34));
+  --card-hover-shadow: 0 24px 48px -28px rgba(0, 0, 0, 0.76), 0 12px 36px -28px rgba(197, 42, 69, 0.3);
+  --card-surface: linear-gradient(145deg, rgba(241, 181, 189, 0.055), rgba(197, 42, 69, 0.025)), rgba(var(--surface), 0.78);
+  --card-surface-hover: linear-gradient(145deg, rgba(241, 181, 189, 0.085), rgba(197, 42, 69, 0.045)), rgba(var(--surface), 0.84);
+  --card-inset-surface: linear-gradient(145deg, rgba(241, 181, 189, 0.11), rgba(84, 19, 33, 0.62));
+  --card-inset-border: rgba(241, 181, 189, 0.14);
+  --card-inset-shadow: inset 0 1px rgba(241, 181, 189, 0.12), 0 8px 18px -14px rgba(0, 0, 0, 0.54);
   --wrapped-gradient: linear-gradient(120deg, #f1b5bd 0%, #d96a7b 38%, #c52a45 72%, #8f1735 100%);
 }
 
@@ -105,8 +127,8 @@ footer {
 
 :root[data-theme='dark'] .atmospheric-background {
   background:
-    radial-gradient(circle at var(--pointer-x) var(--pointer-y), rgba(197, 42, 69, 0.18), transparent 24%),
-    linear-gradient(145deg, #171315 0%, #350d18 52%, #171315 100%);
+    radial-gradient(circle at var(--pointer-x) var(--pointer-y), rgba(197, 42, 69, 0.15), transparent 24%),
+    linear-gradient(145deg, #100a0d 0%, #180b10 42%, #240d15 68%, #100a0d 100%);
 }
 
 :root[data-theme='dark'] .aurora {
@@ -115,15 +137,15 @@ footer {
 }
 
 :root[data-theme='dark'] .aurora-one {
-  background: radial-gradient(circle, rgba(197, 42, 69, 0.58), rgba(84, 19, 33, 0.34) 52%, transparent 74%);
+  background: radial-gradient(circle, rgba(197, 42, 69, 0.5), rgba(36, 13, 21, 0.36) 52%, transparent 74%);
 }
 
 :root[data-theme='dark'] .aurora-two {
-  background: radial-gradient(circle, rgba(217, 106, 123, 0.38), rgba(143, 23, 53, 0.28) 52%, transparent 74%);
+  background: radial-gradient(circle, rgba(217, 106, 123, 0.32), rgba(24, 11, 16, 0.4) 52%, transparent 74%);
 }
 
 :root[data-theme='dark'] .aurora-three {
-  background: radial-gradient(circle, rgba(143, 23, 53, 0.48), rgba(53, 13, 24, 0.34) 52%, transparent 74%);
+  background: radial-gradient(circle, rgba(143, 23, 53, 0.4), rgba(16, 10, 13, 0.42) 52%, transparent 74%);
 }
 
 .film-grain {
@@ -163,48 +185,40 @@ footer {
   animation: gradient-flow 10s ease infinite;
 }
 
-.wrapped-border-flow {
-  background: linear-gradient(135deg, rgba(197,42,69,.7), rgba(217,106,123,.32), rgba(241,181,189,.55));
-}
-
 .liquid-glass-card {
-  border: 1px solid transparent;
-  box-shadow: 0 18px 44px -28px rgba(84, 19, 33, 0.42);
+  border: 1px solid var(--card-outline);
+  box-shadow: var(--card-ambient-shadow);
   isolation: isolate;
-  transition: transform 420ms cubic-bezier(.22,1,.36,1), box-shadow 420ms ease, border-color 420ms ease;
-}
-
-.liquid-glass-card > div[aria-hidden='true'] {
-  border-radius: inherit;
+  transition: transform 420ms cubic-bezier(.22,1,.36,1), box-shadow 420ms ease, border-color 420ms ease, background 420ms ease;
 }
 
 .liquid-glass-card .relative.h-full.w-full {
-  background:
-    linear-gradient(145deg, rgba(255, 255, 255, 0.58), rgba(255, 255, 255, 0.24)),
-    rgba(var(--surface), 0.78);
-  border: 1px solid rgba(255, 255, 255, 0.44);
+  background: var(--card-surface) !important;
   box-shadow:
-    inset 0 1px rgba(255, 255, 255, 0.72),
-    inset 0 -1px rgba(143, 23, 53, 0.04),
-    0 12px 34px -24px rgba(84, 19, 33, 0.38);
+    inset 0 1px var(--card-edge-highlight),
+    var(--card-inner-shadow);
   backdrop-filter: blur(20px) saturate(125%);
   -webkit-backdrop-filter: blur(20px) saturate(125%);
+  transition: background 420ms ease, box-shadow 420ms ease;
 }
 
 .liquid-glass-card:hover {
-  border-color: var(--border-strong);
-  box-shadow: 0 24px 48px -28px rgba(143, 23, 53, 0.48);
+  border-color: transparent;
+  background: var(--card-hover-outline);
+  box-shadow: var(--card-hover-shadow);
 }
 
 :root[data-theme='dark'] .liquid-glass-card .relative.h-full.w-full {
-  background:
-    linear-gradient(145deg, rgba(241, 181, 189, 0.08), rgba(197, 42, 69, 0.025)),
-    rgba(var(--surface), 0.76);
-  border-color: rgba(241, 181, 189, 0.10);
-  box-shadow:
-    inset 0 1px rgba(255, 255, 255, 0.10),
-    inset 0 -1px rgba(197, 42, 69, 0.12),
-    0 18px 38px -26px rgba(0, 0, 0, 0.78);
+  background: var(--card-surface) !important;
+}
+
+.liquid-glass-card:hover .relative.h-full.w-full {
+  background: var(--card-surface-hover) !important;
+}
+
+.liquid-glass-card:focus-visible {
+  outline: 2px solid var(--border-strong);
+  outline-offset: 3px;
 }
 
 .navbar-shell {
@@ -333,23 +347,16 @@ footer {
 }
 
 /* Liquid-glass controls and small surfaces. */
-.liquid-glass-card [class~="bg-zinc-50"],
-.liquid-glass-card [class~="bg-zinc-50/80"],
-.liquid-glass-card [class~="bg-zinc-50/60"],
-.liquid-glass-card [class~="bg-white/90"],
-.liquid-glass-card [class~="bg-white"] {
+.liquid-glass-card [class~="bg-zinc-50"]:not(.glass-pill),
+.liquid-glass-card [class~="bg-zinc-50/80"]:not(.glass-pill),
+.liquid-glass-card [class~="bg-zinc-50/60"]:not(.glass-pill),
+.liquid-glass-card [class~="bg-white/90"]:not(.glass-pill),
+.liquid-glass-card [class~="bg-white"]:not(.glass-pill) {
   backdrop-filter: blur(12px) saturate(130%);
   -webkit-backdrop-filter: blur(12px) saturate(130%);
-  border-color: var(--border) !important;
-  box-shadow: inset 0 1px rgba(255, 255, 255, 0.48), 0 6px 18px -14px rgba(84, 19, 33, 0.32);
-}
-
-.liquid-glass-card [class~="bg-white"] {
-  background: linear-gradient(145deg, rgba(255, 255, 255, 0.62), rgba(241, 181, 189, 0.16)) !important;
-}
-
-:root[data-theme='dark'] .liquid-glass-card [class~="bg-white"] {
-  background: linear-gradient(145deg, rgba(217, 106, 123, 0.10), rgba(84, 19, 33, 0.30)) !important;
+  border-color: var(--card-inset-border) !important;
+  background: var(--card-inset-surface) !important;
+  box-shadow: var(--card-inset-shadow);
 }
 
 button,
@@ -374,6 +381,16 @@ button.rounded-full:hover {
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
   border-color: var(--border) !important;
+}
+
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .liquid-glass-card .relative.h-full.w-full {
+    background: rgba(255, 252, 251, 0.96) !important;
+  }
+
+  :root[data-theme='dark'] .liquid-glass-card .relative.h-full.w-full {
+    background: #350d18 !important;
+  }
 }
 
 .glass-pill {
