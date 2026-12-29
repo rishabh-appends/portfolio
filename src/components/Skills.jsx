@@ -56,7 +56,7 @@ export default function Skills() {
                     {group.items.map((item) => (
                       <span
                         key={item}
-                        className="rounded-2xl border border-zinc-200/90 bg-zinc-50/80 px-4 py-2 text-sm font-medium text-zinc-800 transition-all duration-300 group-hover:border-zinc-300 group-hover:bg-white"
+                        className="glass-pill rounded-2xl border border-zinc-200/90 bg-zinc-50/80 px-4 py-2 text-sm font-medium text-zinc-800 transition-all duration-300 group-hover:border-zinc-300 group-hover:bg-white"
                       >
                         {item}
                       </span>

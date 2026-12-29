@@ -88,7 +88,7 @@ export default function About() {
                           {card.tags.map((tag) => (
                             <span
                               key={tag}
-                              className="rounded-full border border-zinc-200/90 bg-white/90 px-3 py-1 text-xs font-medium text-zinc-700 transition-colors group-hover:border-zinc-300"
+                              className="glass-pill rounded-full border border-zinc-200/90 bg-white/90 px-3 py-1 text-xs font-medium text-zinc-700 transition-colors group-hover:border-zinc-300"
                             >
                               {tag}
                             </span>

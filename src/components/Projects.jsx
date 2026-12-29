@@ -51,11 +51,11 @@ export default function Projects() {
                       </span>
                       <span className="flex items-center gap-2">
                         {project.status && project.status !== project.badge && (
-                          <span className="rounded-full border border-[#F1B5BD]/30 bg-[#541321]/30 px-3 py-1 text-xs font-semibold backdrop-blur-md">
+                          <span className="glass-pill glass-pill--on-accent rounded-full border border-[#F1B5BD]/30 bg-[#541321]/30 px-3 py-1 text-xs font-semibold backdrop-blur-md">
                             {project.status}
                           </span>
                         )}
-                        <span className="rounded-full bg-white/20 px-3 py-1 text-xs font-semibold backdrop-blur-md">
+                        <span className="glass-pill glass-pill--on-accent rounded-full bg-white/20 px-3 py-1 text-xs font-semibold backdrop-blur-md">
                           {project.badge}
                         </span>
                       </span>
@@ -85,7 +85,7 @@ export default function Projects() {
                       {project.technologies.map((tech) => (
                         <span
                           key={tech}
-                          className="rounded-full border border-zinc-200 bg-zinc-50 px-3 py-1 text-xs font-medium text-zinc-700"
+                          className="glass-pill rounded-full border border-zinc-200 bg-zinc-50 px-3 py-1 text-xs font-medium text-zinc-700"
                         >
                           {tech}
                         </span>
@@ -105,7 +105,7 @@ export default function Projects() {
                         <ArrowUpRight className="h-4 w-4" />
                       </a>
                     ) : (
-                      <span className="inline-flex items-center gap-1.5 rounded-full border border-dashed border-zinc-300 bg-zinc-50 px-4 py-2 text-xs font-medium text-zinc-500">
+                      <span className="glass-pill inline-flex items-center gap-1.5 rounded-full border border-dashed border-zinc-300 bg-zinc-50 px-4 py-2 text-xs font-medium text-zinc-500">
                         <Clock className="h-3.5 w-3.5" />
                         Live Demo — Coming Soon
                       </span>
@@ -122,7 +122,7 @@ export default function Projects() {
                         GitHub Repo
                       </a>
                     ) : (
-                      <span className="inline-flex items-center gap-1.5 rounded-full border border-dashed border-zinc-300 bg-zinc-50 px-4 py-2 text-xs font-medium text-zinc-500">
+                      <span className="glass-pill inline-flex items-center gap-1.5 rounded-full border border-dashed border-zinc-300 bg-zinc-50 px-4 py-2 text-xs font-medium text-zinc-500">
                         <Github className="h-3.5 w-3.5" />
                         Repository — Private / In Progress
                       </span>

@@ -83,7 +83,7 @@ export default function Contact() {
                 <button
                   type="button"
                   onClick={handleCopy}
-                  className="inline-flex items-center gap-2 rounded-full border border-zinc-200/80 bg-zinc-50 px-4 py-2 font-mono text-xs text-zinc-600 transition-colors hover:border-zinc-300 hover:text-ink"
+                  className="glass-pill inline-flex items-center gap-2 rounded-full border border-zinc-200/80 bg-zinc-50 px-4 py-2 font-mono text-xs text-zinc-600 transition-colors hover:border-zinc-300 hover:text-ink"
                 >
                   {copyStatus === 'copied' ? (
                     <>

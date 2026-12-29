@@ -47,7 +47,7 @@ export default function Education() {
               <ShimmerCard innerClassName="p-7 sm:p-10">
                 <div className="flex flex-col justify-between gap-6 md:flex-row md:items-start">
                   <div className="space-y-3">
-                    <div className="inline-flex items-center gap-2 rounded-full border border-zinc-200 bg-zinc-50 px-3.5 py-1 text-xs font-semibold text-zinc-700">
+                    <div className="glass-pill inline-flex items-center gap-2 rounded-full border border-zinc-200 bg-zinc-50 px-3.5 py-1 text-xs font-semibold text-zinc-700">
                       <GraduationCap className="h-3.5 w-3.5 text-[#C52A45]" />
                       {edu.status}
                     </div>
@@ -65,7 +65,7 @@ export default function Education() {
                     </p>
                   </div>
 
-                  <div className="inline-flex shrink-0 items-center gap-1.5 rounded-full border border-zinc-200/80 bg-white px-4 py-2 text-xs font-medium text-zinc-600">
+                  <div className="glass-pill inline-flex shrink-0 items-center gap-1.5 rounded-full border border-zinc-200/80 bg-white px-4 py-2 text-xs font-medium text-zinc-600">
                     <MapPin className="h-3.5 w-3.5 text-zinc-400" />
                     {edu.location}
                   </div>
