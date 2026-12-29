@@ -1,0 +1,96 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --wrapped-gradient: linear-gradient(
+    125deg,
+    #2563eb 0%,
+    #06b6d4 18%,
+    #7c3aed 36%,
+    #d946ef 52%,
+    #fb7185 68%,
+    #f97316 82%,
+    #84cc16 100%
+  );
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  overflow-x: hidden;
+  background-color: #fafafc;
+  color: #111113;
+}
+
+@keyframes gradient-flow {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes shimmer-sweep {
+  0% {
+    transform: translateX(-140%) skewX(-20deg);
+  }
+  100% {
+    transform: translateX(240%) skewX(-20deg);
+  }
+}
+
+.wrapped-text-gradient {
+  background-image: var(--wrapped-gradient);
+  background-size: 260% 260%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: gradient-flow 9s ease infinite;
+}
+
+.wrapped-border-flow {
+  background-image: var(--wrapped-gradient);
+  background-size: 300% 300%;
+  animation: gradient-flow 7s ease infinite;
+}
+
+.shimmer-sheen {
+  background: linear-gradient(
+    105deg,
+    transparent 20%,
+    rgba(255, 255, 255, 0.72) 50%,
+    transparent 80%
+  );
+}
+
+.group:hover .shimmer-sheen-active {
+  animation: shimmer-sweep 1.25s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@media (hover: none) and (pointer: coarse) {
+  .mobile-ambient-border {
+    opacity: 0.45 !important;
+  }
+  .mobile-ambient-aura {
+    opacity: 0.14 !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .wrapped-text-gradient,
+  .wrapped-border-flow,
+  .group:hover .shimmer-sheen-active {
+    animation: none !important;
+  }
+}
