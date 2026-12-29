@@ -16,7 +16,7 @@ export default function ThemeToggle() {
     document.documentElement.dataset.theme = theme;
     document.querySelector('meta[name="theme-color"]')?.setAttribute(
       'content',
-      theme === 'dark' ? '#171315' : '#f8f5f4'
+      theme === 'dark' ? '#100a0d' : '#f8f5f4'
     );
   }, [theme]);
 

@@ -38,7 +38,7 @@ export default function About() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 gap-5 md:grid-cols-4">
+        <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {portfolioData.aboutBento.map((card, idx) => {
             const Icon = iconMap[card.id] || Sparkles;
             return (
@@ -51,11 +51,6 @@ export default function About() {
                 className={card.span}
               >
                 <ShimmerCard className="h-full" innerClassName="p-6 sm:p-7">
-                  <div
-                    aria-hidden="true"
-                    className={`pointer-events-none absolute inset-0 bg-gradient-to-br ${card.accent} opacity-60 transition-opacity duration-500 group-hover:opacity-100`}
-                  />
-
                   <div className="relative flex h-full flex-col justify-between gap-5">
                     <div className="flex items-center justify-between">
                       <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.2em] text-zinc-500">

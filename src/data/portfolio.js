@@ -31,24 +31,21 @@ export const portfolioData = {
       label: 'PROFILE',
       title: 'Rishabh Gupta',
       subtitle: 'Based in India',
-      span: 'md:col-span-2',
-      accent: 'from-[#541321]/15 via-[#D96A7B]/10 to-transparent',
+      span: 'sm:col-span-1 lg:col-span-2',
     },
     {
       id: 'education',
       label: 'EDUCATION',
       title: 'B.Tech — IIIT Sonepat',
       subtitle: 'Indian Institute of Information Technology, Sonepat',
-      span: 'md:col-span-2',
-      accent: 'from-[#8F1735]/15 via-[#C52A45]/10 to-transparent',
+      span: 'sm:col-span-1 lg:col-span-2',
     },
     {
       id: 'branch',
       label: 'BRANCH',
       title: 'Computer Science Engineering – Data Science Analytics',
       subtitle: 'Undergraduate Specialization',
-      span: 'md:col-span-3',
-      accent: 'from-[#C52A45]/15 via-[#F1B5BD]/10 to-transparent',
+      span: 'sm:col-span-2 lg:col-span-3',
     },
     {
       id: 'year',
@@ -56,8 +53,7 @@ export const portfolioData = {
       title: 'First Year',
       subtitle: 'Early builder & explorer',
       description: 'B.Tech Undergraduate',
-      span: 'md:col-span-1',
-      accent: 'from-[#350D18]/20 via-[#D96A7B]/10 to-transparent',
+      span: 'sm:col-span-1 lg:col-span-1',
     },
     {
       id: 'interests',
@@ -70,8 +66,7 @@ export const portfolioData = {
         'Data Science',
         'Product Building',
       ],
-      span: 'md:col-span-2',
-      accent: 'from-[#D96A7B]/15 via-[#F1B5BD]/10 to-transparent',
+      span: 'sm:col-span-1 lg:col-span-2',
     },
     {
       id: 'focus',
@@ -79,8 +74,7 @@ export const portfolioData = {
       title: 'Learning by shipping',
       subtitle:
         'Learning programming, building projects, participating in hackathons, and exploring modern development technologies.',
-      span: 'md:col-span-2',
-      accent: 'from-[#541321]/15 via-[#C52A45]/10 to-transparent',
+      span: 'sm:col-span-1 lg:col-span-2',
     },
   ],
 
