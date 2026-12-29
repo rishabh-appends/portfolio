@@ -32,7 +32,7 @@ export default function Hero() {
       <div className="relative mx-auto w-full max-w-6xl px-5 sm:px-8">
         <motion.div
           {...fadeUp(0)}
-          className="mb-8 inline-flex items-center gap-2.5 rounded-full border border-zinc-200/90 bg-white/90 px-4 py-1.5 text-xs font-medium text-zinc-700 shadow-sm backdrop-blur-md"
+          className="glass-pill mb-8 inline-flex items-center gap-2.5 rounded-full border border-zinc-200/90 bg-white/90 px-4 py-1.5 text-xs font-medium text-zinc-700 shadow-sm backdrop-blur-md"
         >
           <span className="relative flex h-2.5 w-2.5">
             <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#D96A7B] opacity-60" />
