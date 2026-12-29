@@ -87,7 +87,7 @@ export default function Contact() {
                 >
                   {copyStatus === 'copied' ? (
                     <>
-                      <Check className="h-3.5 w-3.5 text-emerald-600" />
+                      <Check className="h-3.5 w-3.5 text-[#C52A45]" />
                       Copied {personal.email}
                     </>
                   ) : copyStatus === 'failed' ? (

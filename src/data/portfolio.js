@@ -32,7 +32,7 @@ export const portfolioData = {
       title: 'Rishabh Gupta',
       subtitle: 'Based in India',
       span: 'md:col-span-2',
-      accent: 'from-blue-500/15 via-cyan-400/10 to-transparent',
+      accent: 'from-[#541321]/15 via-[#D96A7B]/10 to-transparent',
     },
     {
       id: 'education',
@@ -40,7 +40,7 @@ export const portfolioData = {
       title: 'B.Tech — IIIT Sonepat',
       subtitle: 'Indian Institute of Information Technology, Sonepat',
       span: 'md:col-span-2',
-      accent: 'from-violet-500/15 via-fuchsia-400/10 to-transparent',
+      accent: 'from-[#8F1735]/15 via-[#C52A45]/10 to-transparent',
     },
     {
       id: 'branch',
@@ -48,7 +48,7 @@ export const portfolioData = {
       title: 'Computer Science Engineering – Data Science Analytics',
       subtitle: 'Undergraduate Specialization',
       span: 'md:col-span-3',
-      accent: 'from-pink-500/15 via-rose-400/10 to-transparent',
+      accent: 'from-[#C52A45]/15 via-[#F1B5BD]/10 to-transparent',
     },
     {
       id: 'year',
@@ -57,7 +57,7 @@ export const portfolioData = {
       subtitle: 'Early builder & explorer',
       description: 'B.Tech Undergraduate',
       span: 'md:col-span-1',
-      accent: 'from-lime-500/20 via-emerald-400/10 to-transparent',
+      accent: 'from-[#350D18]/20 via-[#D96A7B]/10 to-transparent',
     },
     {
       id: 'interests',
@@ -71,7 +71,7 @@ export const portfolioData = {
         'Product Building',
       ],
       span: 'md:col-span-2',
-      accent: 'from-orange-500/15 via-pink-400/10 to-transparent',
+      accent: 'from-[#D96A7B]/15 via-[#F1B5BD]/10 to-transparent',
     },
     {
       id: 'focus',
@@ -80,7 +80,7 @@ export const portfolioData = {
       subtitle:
         'Learning programming, building projects, participating in hackathons, and exploring modern development technologies.',
       span: 'md:col-span-2',
-      accent: 'from-cyan-500/15 via-blue-400/10 to-transparent',
+      accent: 'from-[#541321]/15 via-[#C52A45]/10 to-transparent',
     },
   ],
 
@@ -106,7 +106,7 @@ export const portfolioData = {
       technologies: ['Web Application', 'Opportunity Verification'],
       liveUrl: 'https://offerguard-2027-three.vercel.app/',
       githubUrl: 'https://github.com/hemantmeena0510/Offerguard-2027',
-      previewTheme: 'from-blue-600 via-cyan-500 to-violet-600',
+      previewTheme: 'from-[#350D18] via-[#8F1735] to-[#C52A45]',
       featured: true,
     },
     {
@@ -120,7 +120,7 @@ export const portfolioData = {
       technologies: ['AI Concept', 'Student Safety'],
       liveUrl: null,
       githubUrl: null,
-      previewTheme: 'from-violet-600 via-fuchsia-500 to-rose-500',
+      previewTheme: 'from-[#541321] via-[#8F1735] to-[#D96A7B]',
       featured: false,
     },
     {
@@ -134,7 +134,7 @@ export const portfolioData = {
       technologies: ['Ecosystem Concept', 'Player Identity'],
       liveUrl: null,
       githubUrl: null,
-      previewTheme: 'from-orange-500 via-pink-500 to-lime-500',
+      previewTheme: 'from-[#171315] via-[#541321] to-[#C52A45]',
       featured: false,
     },
   ],
@@ -142,22 +142,22 @@ export const portfolioData = {
   skills: [
     {
       category: 'Programming',
-      accent: 'from-blue-500 to-cyan-400',
+      accent: 'from-[#541321] to-[#C52A45]',
       items: ['C', 'JavaScript'],
     },
     {
       category: 'Frontend',
-      accent: 'from-violet-500 to-fuchsia-500',
+      accent: 'from-[#350D18] to-[#8F1735]',
       items: ['HTML', 'CSS', 'JavaScript'],
     },
     {
       category: 'Development Tools',
-      accent: 'from-rose-500 to-orange-400',
+      accent: 'from-[#8F1735] to-[#D96A7B]',
       items: ['Git', 'GitHub', 'VS Code', 'GitHub Copilot'],
     },
     {
       category: 'AI-Assisted Development',
-      accent: 'from-emerald-500 to-lime-500',
+      accent: 'from-[#C52A45] to-[#F1B5BD]',
       items: ['ChatGPT', 'Claude', 'AI-assisted coding tools'],
     },
   ],

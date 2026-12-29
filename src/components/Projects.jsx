@@ -51,7 +51,7 @@ export default function Projects() {
                       </span>
                       <span className="flex items-center gap-2">
                         {project.status && project.status !== project.badge && (
-                          <span className="rounded-full bg-emerald-400/20 px-3 py-1 text-xs font-semibold backdrop-blur-md">
+                          <span className="rounded-full border border-[#F1B5BD]/30 bg-[#541321]/30 px-3 py-1 text-xs font-semibold backdrop-blur-md">
                             {project.status}
                           </span>
                         )}

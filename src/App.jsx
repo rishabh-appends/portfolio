@@ -10,13 +10,11 @@ import SocialLinks from './components/SocialLinks';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 import AtmosphericBackground from './components/AtmosphericBackground';
-import GlassCursor from './components/GlassCursor';
 
 export default function App() {
   return (
     <div className="min-h-screen text-[#111113]">
       <AtmosphericBackground />
-      <GlassCursor />
       <Navbar />
       <main>
         <Hero />

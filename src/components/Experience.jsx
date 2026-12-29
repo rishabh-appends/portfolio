@@ -103,7 +103,7 @@ export default function Experience() {
                             {item.title}
                           </h3>
                           {item.context && (
-                            <p className="mt-1 text-xs font-semibold text-violet-600">
+                            <p className="mt-1 text-xs font-semibold text-[#C52A45]">
                               {item.context}
                             </p>
                           )}
@@ -115,7 +115,7 @@ export default function Experience() {
                               href={item.link}
                               target="_blank"
                               rel="noopener noreferrer"
-                              className="mt-3 inline-flex items-center gap-1 text-xs font-semibold text-ink underline decoration-zinc-200 underline-offset-4 transition-colors hover:text-violet-700 hover:decoration-violet-500"
+                              className="mt-3 inline-flex items-center gap-1 text-xs font-semibold text-ink underline decoration-zinc-200 underline-offset-4 transition-colors hover:text-[#C52A45] hover:decoration-[#C52A45]"
                             >
                               {item.linkLabel}
                               <ArrowUpRight className="h-3.5 w-3.5" />

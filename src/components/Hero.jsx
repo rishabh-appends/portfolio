@@ -22,11 +22,11 @@ export default function Hero() {
     >
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -top-24 right-[-10%] h-[420px] w-[420px] rounded-full bg-gradient-to-br from-blue-400/15 via-violet-400/15 to-pink-400/15 blur-3xl"
+        className="pointer-events-none absolute -top-24 right-[-10%] h-[420px] w-[420px] rounded-full bg-gradient-to-br from-[#541321]/15 via-[#C52A45]/12 to-[#F1B5BD]/10 blur-3xl"
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute bottom-10 left-[-10%] h-[360px] w-[360px] rounded-full bg-gradient-to-tr from-cyan-400/12 via-lime-400/10 to-orange-300/12 blur-3xl"
+        className="pointer-events-none absolute bottom-10 left-[-10%] h-[360px] w-[360px] rounded-full bg-gradient-to-tr from-[#350D18]/12 via-[#8F1735]/10 to-[#D96A7B]/12 blur-3xl"
       />
 
       <div className="relative mx-auto w-full max-w-6xl px-5 sm:px-8">
@@ -35,8 +35,8 @@ export default function Hero() {
           className="mb-8 inline-flex items-center gap-2.5 rounded-full border border-zinc-200/90 bg-white/90 px-4 py-1.5 text-xs font-medium text-zinc-700 shadow-sm backdrop-blur-md"
         >
           <span className="relative flex h-2.5 w-2.5">
-            <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75" />
-            <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-emerald-500" />
+            <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#D96A7B] opacity-60" />
+            <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-[#C52A45]" />
           </span>
           {personal.availability}
         </motion.div>
