@@ -2,7 +2,7 @@
 
 Personal portfolio for **Rishabh Gupta**, a first-year B.Tech student in Computer Science Engineering – Data Science Analytics. The site introduces my background, interests, projects, skills, and ways to connect.
 
-**Live Demo:** Deployment pending.
+**Live Demo:** [portfolio-zero-lattency.vercel.app](https://portfolio-zero-lattency.vercel.app)
 
 ## Features
 
@@ -56,6 +56,7 @@ src/
   components/   Page sections and reusable UI
   data/         Portfolio text, project details, and social links
   styles/       Tailwind entry point and global styles
+public/         Static assets such as the favicon
 index.html      App shell and SEO metadata
 ```
 
