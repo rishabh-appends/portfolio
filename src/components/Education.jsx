@@ -25,7 +25,7 @@ export default function Education() {
         <div className="relative pl-6 sm:pl-10">
           <div
             aria-hidden="true"
-            className="absolute left-2 top-3 bottom-3 w-[2px] rounded-full bg-gradient-to-b from-blue-500 via-violet-500 to-pink-500 opacity-35 sm:left-3"
+            className="absolute left-2 top-3 bottom-3 w-[2px] rounded-full bg-gradient-to-b from-[#D96A7B] via-[#C52A45] to-[#541321] opacity-50 sm:left-3"
           />
 
           {portfolioData.education.map((edu, index) => (
@@ -39,16 +39,16 @@ export default function Education() {
             >
               <span
                 aria-hidden="true"
-                className="absolute -left-[22px] top-8 flex h-4 w-4 items-center justify-center rounded-full bg-white ring-4 ring-violet-500/20 sm:-left-[34px]"
+                className="absolute -left-[22px] top-8 flex h-4 w-4 items-center justify-center rounded-full bg-white ring-4 ring-[#C52A45]/20 sm:-left-[34px]"
               >
-                <span className="h-2 w-2 rounded-full bg-violet-600" />
+                <span className="h-2 w-2 rounded-full bg-[#C52A45]" />
               </span>
 
               <ShimmerCard innerClassName="p-7 sm:p-10">
                 <div className="flex flex-col justify-between gap-6 md:flex-row md:items-start">
                   <div className="space-y-3">
                     <div className="inline-flex items-center gap-2 rounded-full border border-zinc-200 bg-zinc-50 px-3.5 py-1 text-xs font-semibold text-zinc-700">
-                      <GraduationCap className="h-3.5 w-3.5 text-violet-600" />
+                      <GraduationCap className="h-3.5 w-3.5 text-[#C52A45]" />
                       {edu.status}
                     </div>
 

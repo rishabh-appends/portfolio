@@ -41,7 +41,7 @@ export default function ShimmerCard({
       whileHover={shouldReduceMotion ? undefined : { y: -4 }}
       whileTap={shouldReduceMotion ? undefined : { scale: 0.99 }}
       transition={{ type: 'spring', stiffness: 320, damping: 24 }}
-      className={`group glass-interactive relative rounded-3xl p-[1.5px] transition-shadow duration-500 ${className}`}
+      className={`group liquid-glass-card relative rounded-3xl p-[1.5px] transition-shadow duration-500 ${className}`}
     >
       <div
         aria-hidden="true"
